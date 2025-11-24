@@ -1,0 +1,6 @@
+@Club_Org_HostAddress = http://localhost:5000
+
+GET {{Club_Org_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
